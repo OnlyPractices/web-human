@@ -1,0 +1,28 @@
+{
+  "name": "web-human",
+  "version": "0.2.0",
+  "description": "Turn a portrait and turned views into a photo-matched 3D bust in Blender: fitted cameras, cleaned face, projected textures, strand hair, light solved from the photo, Cycles stills.",
+  "author": {
+    "name": "xiaofeng-babiking",
+    "url": "https://github.com/xiaofeng-babiking"
+  },
+  "homepage": "https://github.com/OnlyPractices/web-human",
+  "repository": "https://github.com/OnlyPractices/web-human",
+  "license": "MIT",
+  "keywords": ["blender", "3d", "head", "bust", "hair", "camera-fitting", "least-squares", "cycles"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "WebHuman",
+    "shortDescription": "Photo-matched 3D busts in Blender",
+    "longDescription": "Fits a generated head mesh to a portrait and turned views of the same person, cleans the face, projects the photos as texture, solves strand hair and the light of the photograph by least squares, and renders comparable Cycles stills.",
+    "developerName": "xiaofeng-babiking",
+    "category": "Design",
+    "capabilities": ["Interactive", "Write"],
+    "websiteURL": "https://github.com/OnlyPractices/web-human",
+    "defaultPrompt": [
+      "Build a photo-matched 3D bust from the pictures in ./inputs",
+      "Fit the hair cut-outs to my head model",
+      "Light and render the bust like the portrait"
+    ]
+  }
+}

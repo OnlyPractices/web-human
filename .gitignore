@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.DS_Store
+# project data never belongs in this repository
+work/
+renders/
+maps/
+compare/
+inputs/
+bust.json
+*.blend
+*.blend1
+*.glb
+*.fbx
+*.npz
+*.npy
+*.hdr
+*.png
+*.jpg
+*.jpeg
+*.task

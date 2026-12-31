@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "web-human",
+  "description": "Photo-matched 3D busts in Blender",
+  "owner": {
+    "name": "xiaofeng-babiking",
+    "url": "https://github.com/xiaofeng-babiking"
+  },
+  "plugins": [
+    {
+      "name": "web-human",
+      "source": "./plugins/web-human",
+      "description": "Turn a portrait and turned views into a photo-matched 3D bust in Blender: fitted cameras, cleaned face, projected textures, strand hair, light solved from the photo, Cycles stills.",
+      "category": "design"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "web-human",
+  "interface": {
+    "displayName": "WebHuman"
+  },
+  "plugins": [
+    {
+      "name": "web-human",
+      "source": {
+        "source": "local",
+        "path": "./plugins/web-human"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    }
+  ]
+}
